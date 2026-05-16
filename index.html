@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💰 AI Expense Tracker</h1>
+
+        <div class="box">
+
+            <h2>Upload Paytm Excel File</h2>
+
+            <input type="file" id="fileInput" accept=".xlsx,.csv">
+
+            <button onclick="uploadFile()">
+                Upload
+            </button>
+
+        </div>
+
+        <div class="box">
+
+            <h2>Summary</h2>
+
+            <p id="totalExpense">
+                Total Expense: ₹0
+            </p>
+
+            <p id="prediction">
+                Predicted Next Month: ₹0
+            </p>
+
+            <p id="topCategory">
+                Top Category: -
+            </p>
+
+        </div>
+
+        <div class="box">
+
+            <h2>Transactions</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
